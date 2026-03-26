@@ -1,0 +1,3 @@
+../Core/Src/timer1.c:12:6:timer_init	96	static
+../Core/Src/timer1.c:89:6:PWM_Start	8	static
+../Core/Src/timer1.c:99:6:BLDC_SetStep	4	static

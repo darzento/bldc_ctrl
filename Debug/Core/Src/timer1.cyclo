@@ -1,0 +1,3 @@
+timer1.c:12:6:timer_init	9
+timer1.c:89:6:PWM_Start	1
+timer1.c:99:6:BLDC_SetStep	7
