@@ -85,7 +85,7 @@ uint32_t uartPrintf(uint8_t ch, const char *fmt, ...)
 	return ret;
 }
 
-void HAL_UART_RxCpltCallback(UART_HandleTypeDef * huart)
+void HAL_UART_RxCpltCallback(UART_HandleTypeDef *huart)
 {
 	if (&huart1 == huart) {
 		uint16_t q_in_next;

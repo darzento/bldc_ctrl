@@ -15,6 +15,14 @@
 
 #include "main.h"
 
-#define _DEF_CH1	0
+enum {
+	_DEF_CH1,
+	_DEF_CH2,
+	_DEF_CH3,
+	_DEF_CH4,
+	_DEF_CH5,
+	_DEF_CH6,
+	_DEF_MAX,
+};
 
 #endif /* INCLUDE_DEF_H_ */
